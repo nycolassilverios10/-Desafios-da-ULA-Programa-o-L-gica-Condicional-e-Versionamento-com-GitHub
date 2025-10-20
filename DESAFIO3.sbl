@@ -1,0 +1,7 @@
+$HEXADECIMAL
+LOAD 5    
+DEC AX      
+CMP 0       
+JZ 5
+JMP 1
+HLT         
